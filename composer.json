@@ -15,7 +15,7 @@
         "enlivenapp/vision": "^1.0",
         "ezyang/htmlpurifier": "^4.19",
         "vlucas/phpdotenv": "^5.6",
-        "phpmailer/phpmailer": "^7.1",
+        "phpmailer/phpmailer": "~7.4.0",
         "league/commonmark": "^2.6",
         "league/html-to-markdown": "^5.1",
         "league/oauth2-client": "^2.9"

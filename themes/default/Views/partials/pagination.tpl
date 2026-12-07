@@ -22,7 +22,7 @@
         </li>
         {% else %}
         <li class="page-item{% if page.active %} active{% endif %}">
-            <a class="page-link" href="{{ page.url }}">{{ page.number }}</a>
+            <a class="page-link" href="{{ page.url }}"{% if page.active %} aria-current="page"{% endif %}>{{ page.number }}</a>
         </li>
         {% endif %}
         {% endfor %}

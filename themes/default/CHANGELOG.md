@@ -5,6 +5,11 @@ All notable changes to the Default theme will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.4.38] - 2026-12-07
+
+### Changed
+- The active page link in pagination carries `aria-current="page"`, so assistive technology announces the current page.
+
 ## [1.4.37] - 2026-11-27
 
 ### Added

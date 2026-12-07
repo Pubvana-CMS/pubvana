@@ -5,6 +5,11 @@ Notable changes to Pubvana will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [3.0.1] - 2026-12-07
+- Covers PRs #15 #16 #17 #18 #19
+- security audit #20 (dependencies) found using older phpmailer dist. now at 7.4.1
+- update pagination partial in default theme
+
 ## [3.0.0] - 2026-11-27
 
 General release for version 3
