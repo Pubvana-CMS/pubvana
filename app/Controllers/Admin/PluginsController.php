@@ -177,7 +177,7 @@ class PluginsController extends AdminController
                 continue;
             }
 
-            if (!$wasEnabled && $wanted) {
+            if (!$wasEnabled) {
                 $refusal = $this->trustVerdict((string) $id, $info, $force, $isAjax);
                 if ($refusal !== null) {
                     $failures[$id] = $refusal;
