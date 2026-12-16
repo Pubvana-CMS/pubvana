@@ -5,6 +5,12 @@ All notable changes to the Forms plugin will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.2.15] - 2026-12-16
+
+### Fixed
+- Form notification emails now include a plain-text alternative, so mail clients
+  and tools that read `text/plain` see the submission.
+
 ## [0.2.14] - 2026-11-08
 
 ### Changed

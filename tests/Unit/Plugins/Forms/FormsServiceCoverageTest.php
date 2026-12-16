@@ -68,9 +68,15 @@ final class FormsServiceCoverageTest extends TestCase
                 {
                 }
 
-                public function sendHtml(string $to, string $subject, string $bodyHtml): void
+                /** @param array<string, mixed> $opts */
+                public function sendHtml(string $to, string $subject, string $bodyHtml, array $opts = []): void
                 {
-                    $this->test->sentEmails[] = ['to' => $to, 'subject' => $subject, 'body' => $bodyHtml];
+                    $this->test->sentEmails[] = [
+                        'to' => $to,
+                        'subject' => $subject,
+                        'body' => $bodyHtml,
+                        'alt' => $opts['alt'] ?? null,
+                    ];
                 }
             },
             'request' => static fn (): object => new class {
@@ -571,10 +577,12 @@ final class FormsServiceCoverageTest extends TestCase
         self::assertTrue($result['ok']);
         self::assertCount(2, $this->sentEmails);
         self::assertSame('a@test.example', $this->sentEmails[0]['to']);
+        self::assertStringContainsString('name: Ada', (string) $this->sentEmails[0]['alt']);
 
         // Throwing mailer: submission still stores.
         $app->map('mailer', static fn (): object => new class {
-            public function sendHtml(string $to, string $subject, string $bodyHtml): void
+            /** @param array<string, mixed> $opts */
+            public function sendHtml(string $to, string $subject, string $bodyHtml, array $opts = []): void
             {
                 throw new \RuntimeException('smtp down');
             }

@@ -9,7 +9,7 @@ Form builder for Pubvana. Create forms in the admin, embed them on your site, an
 - Embed a form in content with a shortcode, or place it in a region as a block
 - Review submissions in the admin
 - Spam controls: honeypot, rate limit, and optional captcha
-- Email each submission to the addresses you set
+- Email each submission to the addresses you set, with a plain-text version included
 - Managing forms requires the forms.manage permission
 
 ## Usage

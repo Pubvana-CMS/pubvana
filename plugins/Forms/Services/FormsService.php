@@ -849,11 +849,12 @@ class FormsService
         foreach ($payload as $key => $value) {
             $lines[] = $key . ': ' . (is_scalar($value) ? (string) $value : json_encode($value, JSON_UNESCAPED_SLASHES));
         }
-        $body = nl2br(htmlspecialchars(implode("\n", $lines)));
+        $plain = implode("\n", $lines);
+        $body = nl2br(htmlspecialchars($plain));
 
         foreach ($emails as $email) {
             try {
-                $this->app->mailer()->sendHtml($email, $subject, $body);
+                $this->app->mailer()->sendHtml($email, $subject, $body, ['alt' => $plain]);
             } catch (\Throwable) {
                 // Intentionally swallow delivery failures.
             }
