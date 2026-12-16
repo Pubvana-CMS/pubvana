@@ -45,7 +45,7 @@
                         <button type="button" class="btn btn-outline-primary btn-sm" data-add-field="textarea">Textarea</button>
                         <button type="button" class="btn btn-outline-primary btn-sm" data-add-field="email">Email</button>
                         <button type="button" class="btn btn-outline-primary btn-sm" data-add-field="phone">Phone</button>
-                        <button type="button" class="btn btn-outline-primary btn-sm" data-add-field="select">Select</button>
+                        <button type="button" class="btn btn-outline-primary btn-sm" data-add-field="select">Select/Dropdown</button>
                         <button type="button" class="btn btn-outline-primary btn-sm" data-add-field="radio">Radio</button>
                         <button type="button" class="btn btn-outline-primary btn-sm" data-add-field="checkbox">Checkbox</button>
                         <button type="button" class="btn btn-outline-primary btn-sm" data-add-field="hidden">Hidden</button>
