@@ -5,6 +5,11 @@ Notable changes to Pubvana will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [3.0.3] - 2026-12-17
+
+### Dependency update
+- Addresses PR #23 guzzle, php-generator, psr7, psalm
+
 ## [3.0.2] - 2026-12-14
 
 ### Security - dependency update: (Security #25)
