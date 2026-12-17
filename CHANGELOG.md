@@ -5,6 +5,19 @@ Notable changes to Pubvana will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [3.0.2] - 2026-12-14
+
+### Security - dependency update: (Security #25)
+- Response header lines misread as separate headers in guzzlehttp/guzzle
+- Proxy credentials disclosed to tunneled origins by the stream handler in guzzlehttp/guzzle  
+
+### Dependency Updates
+- Addresses and closes PR #22 - updates to phpmailer, commonmark, html-to-markdown, tracy, phpstan, and psalm
+
+### Changed
+- Added "Dropdown" to Select in Forms admin to make it easier to intuit.
+- Added Plain text to emails sent in Forms plugin (v0.2.15)
+
 ## [3.0.1] - 2026-12-07
 - Covers PRs #15 #16 #17 #18 #19
 - security audit #20 (dependencies) found using older phpmailer dist. now at 7.4.1
