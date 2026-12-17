@@ -15,7 +15,7 @@
         "enlivenapp/vision": "^1.0",
         "ezyang/htmlpurifier": "^4.19",
         "vlucas/phpdotenv": "^5.6",
-        "phpmailer/phpmailer": "~7.4.0",
+        "phpmailer/phpmailer": "~7.5.0",
         "league/commonmark": "^2.6",
         "league/html-to-markdown": "^5.1",
         "league/oauth2-client": "^2.9"
@@ -44,7 +44,7 @@
         "flightphp/tracy-extensions": "^0.3.0",
         "tracy/tracy": "^2.10",
         "phpstan/phpstan": "^2.2",
-        "vimeo/psalm": "6.4.0",
+        "vimeo/psalm": "6.21.4",
         "phpunit/phpunit": "^11.0"
     }
 }
