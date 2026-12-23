@@ -5,6 +5,12 @@ Notable changes to Pubvana will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## Upcoming Released
+
+### Changed
+- Updated league/html-to-markdown to 5.2.7  PR #24
+- league/commonmark updated 2.10.14 → 2.11.1 (No PR, found with `composer audit`)
+
 ## [3.0.3] - 2026-12-17
 
 ### Dependency update
