@@ -5,6 +5,14 @@ Notable changes to Pubvana will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [3.0.5] - 2026-12-28
+
+### Security - dependency update:
+- nette/php-generator (v4.2.5 => v4.2.6)
+
+### Dependency Update
+- Upgrading phpmailer/phpmailer (v7.5.0 => v7.5.1)
+
 ## [3.0.4] - 2026-12-28
 
 ### Security - dependency update:
