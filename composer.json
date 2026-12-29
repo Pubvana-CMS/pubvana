@@ -45,6 +45,6 @@
         "tracy/tracy": "^2.10",
         "phpstan/phpstan": "^2.2",
         "vimeo/psalm": "6.21.5",
-        "phpunit/phpunit": "^11.0"
+        "phpunit/phpunit": "^13.5"
     }
 }
