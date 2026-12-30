@@ -1,6 +1,15 @@
 {
     "releases": [
         {
+            "version": "3.0.6",
+            "release_date": "2026-12-29",
+            "min_php_version": "8.2",
+            "breaking_changes": [],
+            "migration_notes": [],
+            "notices": ["Security updates - update immediately"],
+            "download_url": "https://github.com/Pubvana-CMS/pubvana/releases/download/3.0.6/release.zip"
+        },
+        {
             "version": "3.0.5",
             "release_date": "2026-12-28",
             "min_php_version": "8.2",

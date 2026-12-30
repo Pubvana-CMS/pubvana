@@ -5,6 +5,19 @@ Notable changes to Pubvana will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/),
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [3.0.6] - 2026-12-29
+
+### Security - dependency update:
+- Upgraded league/html-to-markdown (5.2.8 => 5.2.10) - NO CVE - Advisory ID PKSA-3k8m-1cnv-963c 
+- Upgraded nette/php-generator (v4.2.6 => v4.2.7) - NO CVE - Advisory ID PKSA-x6zg-wxpr-hcw1
+
+### Dependency Update
+- Upgraded league/commonmark (2.12.0 => 2.12.2)
+- Upgraded league/oauth2-client (2.10.0 => 2.10.1)
+- Upgraded phpmailer/phpmailer (v7.5.1 => v7.5.3)
+- Upgraded tracy/tracy (v2.12.3 => v2.13.0)
+- Upgraded vimeo/psalm (6.21.5 => 6.23.0)
+
 ## [3.0.5] - 2026-12-28
 
 ### Security - dependency update:
